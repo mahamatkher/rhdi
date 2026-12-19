@@ -179,12 +179,12 @@ const prose = (items) => `<section class="pad-s"><div class="wrap"><div class="p
 const mail = `<a href="mailto:${CONFIG.email}">${CONFIG.email}</a>`;
 const legal = ({ t }) => prose(t([
   ['Éditeur du site', `Résilience Humanitaire et Développement Intégré (RHDI), organisation communautaire à but non lucratif, Tchad. Contact : ${mail}.`, 'La dénomination légale exacte, le numéro d’enregistrement, l’adresse du siège et le nom du responsable de la publication sont en cours de confirmation et seront ajoutés ici.'],
-  ['Hébergement', 'Le nom et l’adresse de l’hébergeur seront indiqués à la mise en ligne du site.'],
+  ['Hébergement', 'GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.'],
   ['Contenus', 'Les informations sur les domaines d’activité, la campagne et la participation à la Tadamon Crowdfunding Academy proviennent de documents attribués à Tadamon et restent soumises à validation par RHDI. Elles ne constituent pas une accréditation par l’ONU, la BID ou le gouvernement.'],
   ['Signaler une erreur', `Pour demander une correction ou le retrait d’une photo, écrivez à ${mail}.`],
 ], [
   ['Publisher', `Résilience Humanitaire et Développement Intégré (RHDI), community-based non-profit organization, Chad. Contact: ${mail}.`, 'The exact legal name, registration number, head office address and name of the person responsible for publication are being confirmed and will be added here.'],
-  ['Hosting', 'The name and address of the hosting provider will be given when the site goes online.'],
+  ['Hosting', 'GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States.'],
   ['Content', 'Information about areas of activity, the campaign and participation in the Tadamon Crowdfunding Academy comes from material attributed to Tadamon and remains subject to validation by RHDI. It does not constitute accreditation by the UN, the IsDB or the government.'],
   ['Report an error', `To request a correction or the removal of a photo, write to ${mail}.`],
 ]));
@@ -193,13 +193,13 @@ const privacy = ({ t }) => prose(t([
   ['Formulaire de contact', 'Le formulaire prépare un e-mail dans votre propre application. Votre nom, votre adresse e-mail et votre message ne sont transmis à RHDI que si vous envoyez cet e-mail.', 'L’adresse de RHDI est une adresse Gmail : les messages reçus sont donc hébergés par Google.'],
   ['Utilisation de vos données', 'Vos données servent uniquement à répondre à votre demande.'],
   ['Vos demandes', `Pour consulter, corriger ou faire supprimer vos données, écrivez à ${mail}.`],
-  ['Hébergement', 'L’hébergeur peut conserver des journaux techniques (adresse IP, date de visite). Son identité sera précisée à la mise en ligne.'],
+  ['Hébergement', 'Le site est hébergé par GitHub Pages (GitHub, Inc., États-Unis), qui enregistre l’adresse IP des visiteurs pour des raisons de sécurité.'],
 ], [
   ['What this site collects', 'This site uses no cookies, no audience measurement and no advertising. It does not record anything typed into the form.'],
   ['Contact form', 'The form prepares an email in your own app. Your name, email address and message reach RHDI only if you send that email.', 'RHDI’s address is a Gmail address, so messages it receives are hosted by Google.'],
   ['How your data is used', 'Your data is used only to answer your request.'],
   ['Your requests', `To see, correct or delete your data, write to ${mail}.`],
-  ['Hosting', 'The hosting provider may keep technical logs (IP address, date of visit). Its identity will be given when the site goes online.'],
+  ['Hosting', 'The site is hosted by GitHub Pages (GitHub, Inc., United States), which logs visitors’ IP addresses for security purposes.'],
 ]));
 
 export const pages = [
