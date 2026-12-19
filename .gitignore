@@ -1,0 +1,4 @@
+site/
+node_modules/
+# notes internes, non publiées
+A-VALIDER.md
